@@ -16,6 +16,3 @@
 ##### 支付类库
 - [RSA](/traveleco/api/wiki/RSA "RSA")
 
-
-﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
-**This wiki is created by [[amWiki](http://amwiki.org)]**
